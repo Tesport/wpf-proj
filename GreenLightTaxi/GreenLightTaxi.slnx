@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../GreenLightTaxi.Tests/GreenLightTaxi.Tests.csproj" Id="1cd337e3-69a4-4783-b672-53aeb5cbff31" />
+  <Project Path="GreenLightTaxi.csproj" Id="5d03480a-05f8-40e2-98ea-ad509e30b5f3" />
+</Solution>

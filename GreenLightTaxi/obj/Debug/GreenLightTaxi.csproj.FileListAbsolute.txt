@@ -1,0 +1,74 @@
+E:\C#Projects\GreenLightTaxi\bin\Debug\GreenLightTaxi.exe.config
+E:\C#Projects\GreenLightTaxi\bin\Debug\GreenLightTaxi.exe
+E:\C#Projects\GreenLightTaxi\bin\Debug\GreenLightTaxi.pdb
+E:\C#Projects\GreenLightTaxi\bin\Debug\EntityFramework.dll
+E:\C#Projects\GreenLightTaxi\bin\Debug\EntityFramework.SqlServer.dll
+E:\C#Projects\GreenLightTaxi\bin\Debug\EntityFramework.xml
+E:\C#Projects\GreenLightTaxi\bin\Debug\EntityFramework.SqlServer.xml
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.csproj.AssemblyReference.cache
+E:\C#Projects\GreenLightTaxi\obj\Debug\Resources\Styles\Styles.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\OrderPage.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\HistoryPage.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\ProfilePage.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\PaymentPage.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\TrackPage.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Window\LoginWindow.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Window\RegistrationWindow.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Window\DashboardWindow.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\App.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi_Content.g.cs
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi_MarkupCompile.cache
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi_MarkupCompile.lref
+E:\C#Projects\GreenLightTaxi\obj\Debug\App.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\OrderPage.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\HistoryPage.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\ProfilePage.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\PaymentPage.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Page\TrackPage.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Window\LoginWindow.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Window\RegistrationWindow.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\View\Window\DashboardWindow.baml
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.g.resources
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.Properties.Resources.resources
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.csproj.GenerateResource.cache
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.csproj.CoreCompileInputs.cache
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLig.C13159B8.Up2Date
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.exe
+E:\C#Projects\GreenLightTaxi\obj\Debug\GreenLightTaxi.pdb
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.exe
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.pdb
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\GreenLightTaxi.exe.config
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\GreenLightTaxi.exe
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\GreenLightTaxi.pdb
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\EntityFramework.dll
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\EntityFramework.xml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.csproj.AssemblyReference.cache
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\Resources\Styles\Styles.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\OrderPage.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\HistoryPage.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\ProfilePage.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\PaymentPage.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\TrackPage.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Window\LoginWindow.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Window\RegistrationWindow.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Window\DashboardWindow.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\App.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi_Content.g.cs
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi_MarkupCompile.cache
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi_MarkupCompile.lref
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\App.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\OrderPage.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\HistoryPage.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\ProfilePage.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\PaymentPage.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Page\TrackPage.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Window\LoginWindow.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Window\RegistrationWindow.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\View\Window\DashboardWindow.baml
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.g.resources
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.Properties.Resources.resources
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.csproj.GenerateResource.cache
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLightTaxi.csproj.CoreCompileInputs.cache
+C:\Users\7006v\Desktop\wpf-project\Программная часть\GreenLightTaxi\obj\Debug\GreenLig.C13159B8.Up2Date

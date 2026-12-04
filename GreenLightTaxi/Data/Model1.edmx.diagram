@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="209f3a2ed2f04d509eb130bd02eda753" Name="Diagram1" ZoomLevel="85">
+        <EntityTypeShape EntityType="TaxiDbModel.Card" Width="1.5" PointX="3" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.Driver" Width="1.5" PointX="6" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.Order" Width="1.5" PointX="3" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.Penalty" Width="1.5" PointX="5.25" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.Review" Width="1.5" PointX="5.25" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.sysdiagram" Width="1.5" PointX="8.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.Tracking" Width="1.5" PointX="8.25" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="TaxiDbModel.User" Width="1.5" PointX="0.75" PointY="5.25" IsExpanded="true" />
+        <AssociationConnector Association="TaxiDbModel.FK_Cards_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="TaxiDbModel.FK_Trackings_Drivers" ManuallyRouted="false" />
+        <AssociationConnector Association="TaxiDbModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="TaxiDbModel.FK_Penalties_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="TaxiDbModel.FK_Reviews_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="TaxiDbModel.FK_Trackings_Orders" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

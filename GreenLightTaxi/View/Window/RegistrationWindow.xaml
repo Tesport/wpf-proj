@@ -1,0 +1,53 @@
+﻿<Window x:Class="GreenLightTaxi.RegistrationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GreenLightTaxi"
+        mc:Ignorable="d"
+        Title="Регистрация" Height="868" Width="1280"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Background}">
+
+    <Grid>
+        <Border Background="{StaticResource Card}" CornerRadius="20"
+                Width="438" Padding="40,32"
+                HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Border Style="{StaticResource Logo}"/>
+                    <TextBlock Text="Зелёный огонёк" Style="{StaticResource BrandName}"/>
+                </StackPanel>
+
+                <TextBlock Text="Регистрация" Style="{StaticResource Heading}" Margin="0,20,0,0"/>
+                <TextBlock Text="Создайте учётную запись пассажира" Style="{StaticResource Subtitle}"/>
+                
+                <TextBlock Text="Фамилия, имя, отчество" Style="{StaticResource Label}" Margin="2,28,0,6"/>
+                <TextBox x:Name="FioBox" Style="{StaticResource Field}" Tag="Иванов Иван Иванович"/>
+
+                <TextBlock Text="Номер телефона" Style="{StaticResource Label}" Margin="2,16,0,6"/>
+                <TextBox x:Name="PhoneBox" Style="{StaticResource Field}" Tag="+7 (900) 000-00-00"/>
+
+                <TextBlock Text="Логин" Style="{StaticResource Label}" Margin="2,16,0,6"/>
+                <TextBox x:Name="LoginBox" Style="{StaticResource Field}" Tag="Придумайте логин для входа"/>
+
+                <TextBlock Text="Пароль" Style="{StaticResource Label}" Margin="2,16,0,6"/>
+                <PasswordBox x:Name="PasswordBox" Style="{StaticResource PassField}"/>
+                <TextBlock Text="Минимум 8 символов, латинские буквы и цифры" Style="{StaticResource Hint}"/>
+
+                <TextBlock Text="Повторите пароль" Style="{StaticResource Label}" Margin="2,16,0,6"/>
+                <PasswordBox x:Name="PasswordConfirmBox" Style="{StaticResource PassField}"/>
+
+                <Button Content="Зарегистрироваться" Style="{StaticResource PrimaryButton}"
+                        Margin="0,28,0,0" Click="Register_Click"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
+                    <TextBlock Text="Уже есть аккаунт? " Style="{StaticResource MutedText}"/>
+                    <TextBlock Text="Войти" Style="{StaticResource LinkText}"
+                               MouseLeftButtonUp="Login_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

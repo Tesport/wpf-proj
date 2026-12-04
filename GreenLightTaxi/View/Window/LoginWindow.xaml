@@ -1,0 +1,48 @@
+﻿<Window x:Class="GreenLightTaxi.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GreenLightTaxi"
+        mc:Ignorable="d"
+               Title="Зелёный огонёк" Height="868" Width="1280"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Background}">
+
+    <Grid>
+        <Border Background="{StaticResource Card}" CornerRadius="20"
+                Width="438" Padding="40,32"
+                HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Border Background="{StaticResource Primary}" Width="50" Height="50" CornerRadius="12"/>
+                    <TextBlock Text="Зелёный огонёк" FontFamily="Nokora" FontSize="24"
+                               Foreground="{StaticResource TextDark}"
+                               VerticalAlignment="Center" Margin="14,0,0,0"/>
+                </StackPanel>
+
+                <TextBlock Text="Вход в систему" Style="{StaticResource Heading}" Margin="0,20,0,0"/>
+                <TextBlock Text="Войдите в свою учётную запись пассажира" Style="{StaticResource Subtitle}"/>
+
+                <TextBlock Text="Логин" Style="{StaticResource Label}" Margin="2,32,0,6"/>
+                <TextBox x:Name="LoginBox" Style="{StaticResource Field}" Tag="Ваш логин"/>
+
+                <TextBlock Text="Пароль" Style="{StaticResource Label}" Margin="2,16,0,6"/>
+                <PasswordBox x:Name="PasswordBox" Style="{StaticResource PassField}"/>
+
+                <Button Content="Войти" Style="{StaticResource PrimaryButton}"
+                        Margin="0,28,0,0" Click="Login_Click"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
+                    <TextBlock Text="Нет аккаунта? " FontFamily="Nokora" FontSize="14"
+                               Foreground="{StaticResource TextGray}"/>
+                    <TextBlock Text="Зарегистрироваться" FontFamily="Nokora" FontSize="14"
+                               Foreground="{StaticResource Primary}" Cursor="Hand"
+                               MouseLeftButtonUp="Register_Click"/>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,9 @@
+﻿<Application x:Class="GreenLightTaxi.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:GreenLightTaxi"
+             StartupUri="/View/Window/LoginWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary Source="/Resources/Styles/Styles.xaml"/>
+    </Application.Resources>
+</Application>
